@@ -49,6 +49,20 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "SiteBlocker for Mac: Free Website Blocker (30-second tour)",
+  "description": "A 30-second tour of SiteBlocker, the free website blocker for macOS: block social media, YouTube and adult sites in every browser, with a password lock and weekly free time.",
+  "thumbnailUrl": "https://productify.online/siteblocker/video/siteblocker-mac-promo-poster.jpg",
+  "uploadDate": "2026-12-10",
+  "duration": "PT31S",
+  "contentUrl": "https://productify.online/siteblocker/video/siteblocker-mac-promo.mp4",
+  "embedUrl": "https://productify.online/siteblocker/#video",
+  "publisher": { "@type": "Organization", "name": "Productify", "logo": { "@type": "ImageObject", "url": "https://productify.online/siteblocker/assets/productify-logo.png" } }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "Is SiteBlocker free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. SiteBlocker is free to download and use on your Mac." } },
@@ -95,6 +109,8 @@
   .meta { color: var(--muted); font-size: 14px; margin-top: 14px; }
   .hero-shot { margin: 52px auto 0; max-width: 980px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
   .hero-shot img { display: block; width: 100%; height: auto; }
+  .video-wrap { max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #0b0b12; }
+  .video-wrap video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   section { padding: 76px 0; }
   section.alt { background: var(--bg2); }
   h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -.8px; margin: 0 0 12px; text-align: center; }
@@ -131,6 +147,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Productify home"><img src="assets/productify-logo.png" alt="Productify logo" width="32" height="32">Productify</a>
     <nav>
+      <a href="#video">Video</a>
       <a href="#features">Features</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#install">Install</a>
@@ -152,6 +169,20 @@
       </a>
       <div class="meta">macOS 13 Ventura or newer · Apple Silicon &amp; Intel · 2.3 MB · No account needed</div>
       <div class="hero-shot"><img src="screenshots/siteblocker-mac-overview.png" alt="SiteBlocker for Mac dashboard: blocking on, 14 sites blocked, adult content filter and weekly free time" width="1600" height="1137"></div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="wrap">
+      <h2>Watch the 30-second tour</h2>
+      <p class="sub">See how SiteBlocker blocks distractions on your Mac, from choosing sites to weekly free time.</p>
+      <div class="video-wrap">
+        <video controls playsinline preload="none" poster="video/siteblocker-mac-promo-poster.jpg" width="1920" height="1080"
+               aria-label="SiteBlocker for Mac promo video">
+          <source src="video/siteblocker-mac-promo.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="video/siteblocker-mac-promo.mp4">Download it</a> instead.
+        </video>
+      </div>
     </div>
   </section>
 
