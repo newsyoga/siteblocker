@@ -27,6 +27,8 @@ th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vert
 thead th{background:var(--bg2);font-weight:650;position:sticky;top:0}
 tbody th{font-weight:600;white-space:nowrap}
 td.us,th.us{background:color-mix(in srgb,#4438cc 8%,transparent)}
+.tablewrap.wide{width:min(1240px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%)}
+.tablewrap.wide table{font-size:14px}.tablewrap.wide th,.tablewrap.wide td{padding:11px 10px}
 .y{color:var(--yes);font-weight:650}.n{color:var(--no);font-weight:650}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin-top:0}
