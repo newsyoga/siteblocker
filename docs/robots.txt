@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newsyoga.github.io/siteblocker-mac/sitemap.xml
