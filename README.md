@@ -104,7 +104,7 @@ SiteBlocker is a free, native Mac **menu bar app** that blocks in every browser,
 
 ## Feedback and support
 
-Found a bug or have an idea? [Open an issue](https://github.com/newsyoga/siteblocker/issues). Please include your macOS version and what you expected to happen.
+Questions, ideas or found a bug? Email **[support@productify.online](mailto:support@productify.online)** or [open an issue](https://github.com/newsyoga/siteblocker/issues). Please include your macOS version and what you expected to happen.
 
 ## License
 
