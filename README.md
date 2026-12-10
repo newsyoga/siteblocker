@@ -14,6 +14,10 @@ macOS 13 Ventura or newer · Apple Silicon (M1/M2/M3/M4) and Intel · 2 MB · by
 
 ---
 
+## Watch the 30-second tour
+
+[![SiteBlocker for Mac: 30-second promo video](docs/video/siteblocker-mac-promo-poster.jpg)](https://productify.online/siteblocker/#video)
+
 ## What is SiteBlocker?
 
 **SiteBlocker is a free website blocker for Mac.** It stops you from opening time-wasting and harmful websites, including **Facebook, Instagram, Reddit, X (Twitter), TikTok, YouTube, Netflix** and **over a million adult (porn) websites**. It works system-wide, so it blocks them in **Safari, Chrome, Firefox, Brave, Edge, Arc** and every other app on your Mac, not just in one browser.
