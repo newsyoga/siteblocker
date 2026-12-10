@@ -2,6 +2,19 @@
 
 All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker/releases).
 
+## 1.3.0 (2026-12-11)
+
+**Block apps too.**
+
+- New **Apps** card on the first screen and a **Blocked apps** page: tick games, chat and streaming apps (Steam, Discord, WhatsApp, Messages, Music, TV…). While blocking is on, SiteBlocker closes them whenever they open.
+- Lists your own apps and macOS's built-in apps, with icons and a search box; **Choose an app…** adds apps from anywhere.
+- Apps are matched by their identity, not their name, so renaming or moving an app doesn't get around the block; an app's helper processes are closed too.
+- Same rules as websites: blocking an app needs no password, unblocking one does, and pause, free time and Turn off apply to apps.
+- **Recently closed** shows which apps SiteBlocker closed and when.
+- Finder, the Dock, System Settings and SiteBlocker itself can never be blocked, so you can't lock yourself out.
+- You can now start blocking with only apps chosen.
+- Fix: right after an update the app could briefly think the helper had stopped and offer a reinstall that the password lock refused. It now checks again first, and **Restart helper** restarts the helper without replacing its files, so it works while locked.
+
 ## 1.2.0 (2026-12-10)
 
 First public release.
