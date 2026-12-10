@@ -4,7 +4,7 @@
 
 **Block distracting websites, social media, YouTube and adult content on your Mac, in every browser and app. Lock it with a password so it sticks. Plan weekly free time.**
 
-[**⬇ Download SiteBlocker for Mac (free)**](https://github.com/newsyoga/siteblocker-mac/releases/latest/download/SiteBlocker.dmg)
+[**⬇ Download SiteBlocker for Mac (free)**](https://github.com/newsyoga/siteblocker-mac/releases/latest/download/SiteBlocker.dmg) · [**🌐 Website**](https://newsyoga.github.io/siteblocker-mac/)
 
 macOS 13 Ventura or newer · Apple Silicon (M1/M2/M3/M4) and Intel · 2 MB · by **Productify**
 
