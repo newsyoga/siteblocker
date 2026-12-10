@@ -1,0 +1,11 @@
+# release files are attached to GitHub Releases, never committed
+*.dmg
+*.dmg.sha256
+*.zip
+*.app/
+.DS_Store
+# no source code in this repository
+*.swift
+*.sh
+Package.swift
+Sources/
