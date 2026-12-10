@@ -1,6 +1,6 @@
 # SiteBlocker for Mac: Changelog
 
-All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker-mac/releases).
+All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker/releases).
 
 ## 1.2.0 (2026-12-10)
 
