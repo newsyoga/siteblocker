@@ -109,7 +109,12 @@
   .meta { color: var(--muted); font-size: 14px; margin-top: 14px; }
   .hero-shot { margin: 52px auto 0; max-width: 980px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
   .hero-shot img { display: block; width: 100%; height: auto; }
-  .video-wrap { max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #0b0b12; }
+  .video-wrap { position: relative; max-width: 980px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #0b0b12; }
+  .unmute { position: absolute; top: 16px; right: 16px; display: none; align-items: center; gap: 8px; padding: 9px 16px; border: 0; border-radius: 999px;
+            background: rgba(10,10,20,.72); color: #fff; font: 600 15px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; cursor: pointer;
+            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+  .unmute.show { display: inline-flex; }
+  .unmute:hover { background: rgba(10,10,20,.88); }
   .video-wrap video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   section { padding: 76px 0; }
   section.alt { background: var(--bg2); }
@@ -177,11 +182,12 @@
       <h2>Watch the 30-second tour</h2>
       <p class="sub">See how SiteBlocker blocks distractions on your Mac, from choosing sites to weekly free time.</p>
       <div class="video-wrap">
-        <video controls playsinline preload="none" poster="video/siteblocker-mac-promo-poster.jpg" width="1920" height="1080"
+        <video id="promo" controls playsinline muted preload="none" poster="video/siteblocker-mac-promo-poster.jpg" width="1920" height="1080"
                aria-label="SiteBlocker for Mac promo video">
           <source src="video/siteblocker-mac-promo.mp4" type="video/mp4">
           Your browser cannot play this video. <a href="video/siteblocker-mac-promo.mp4">Download it</a> instead.
         </video>
+        <button class="unmute" id="unmute" type="button" aria-label="Turn sound on">🔊 Tap for sound</button>
       </div>
     </div>
   </section>
@@ -266,5 +272,29 @@
     <span><a href="https://github.com/newsyoga/siteblocker/releases">Releases</a><a href="https://github.com/newsyoga/siteblocker/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/newsyoga/siteblocker/blob/main/LICENSE">License</a><a href="mailto:support@productify.online">support@productify.online</a></span>
   </div>
 </footer>
+
+<script>
+  // Autoplay the promo (muted, as browsers require) when it scrolls into view; pause when it leaves.
+  // A viewer who pauses it keeps it paused; unmuting keeps the sound on; "Reduce motion" turns autoplay off.
+  (function () {
+    var v = document.getElementById('promo'), btn = document.getElementById('unmute');
+    if (!v || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var userPaused = false, autoPausing = false;
+    v.addEventListener('pause', function () { if (!autoPausing && !v.ended) userPaused = true; autoPausing = false; });
+    v.addEventListener('play', function () { userPaused = false; });
+    v.addEventListener('volumechange', function () { btn.classList.toggle('show', v.muted && !v.paused); });
+    v.addEventListener('playing', function () { btn.classList.toggle('show', v.muted); });
+    v.addEventListener('ended', function () { btn.classList.remove('show'); });
+    btn.addEventListener('click', function () { v.muted = false; v.volume = 1; if (v.paused) v.play(); btn.classList.remove('show'); });
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && e.intersectionRatio >= 0.5) {
+          if (!userPaused && v.paused && !v.ended) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        } else if (!v.paused) { autoPausing = true; v.pause(); }
+      });
+    }, { threshold: [0, 0.5] }).observe(v);
+  })();
+</script>
 </body>
 </html>
