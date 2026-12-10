@@ -4,7 +4,7 @@
 
 **Block distracting websites, social media, YouTube and adult content on your Mac, in every browser and app. Lock it with a password so it sticks. Plan weekly free time.**
 
-[**⬇ Download SiteBlocker for Mac (free)**](https://github.com/newsyoga/siteblocker-mac/releases/latest/download/SiteBlocker.dmg) · [**🌐 Website**](https://newsyoga.github.io/siteblocker-mac/)
+[**⬇ Download SiteBlocker for Mac (free)**](https://github.com/newsyoga/siteblocker/releases/latest/download/SiteBlocker.dmg) · [**🌐 Website**](https://productify.online/siteblocker/)
 
 macOS 13 Ventura or newer · Apple Silicon (M1/M2/M3/M4) and Intel · 2 MB · by **Productify**
 
@@ -47,7 +47,7 @@ If you have ever closed a distracting tab and caught yourself typing its address
 
 ## Download and install
 
-1. **[Download SiteBlocker.dmg](https://github.com/newsyoga/siteblocker-mac/releases/latest/download/SiteBlocker.dmg)** (or pick a version on the [Releases page](https://github.com/newsyoga/siteblocker-mac/releases)).
+1. **[Download SiteBlocker.dmg](https://github.com/newsyoga/siteblocker/releases/latest/download/SiteBlocker.dmg)** (or pick a version on the [Releases page](https://github.com/newsyoga/siteblocker/releases)).
 2. Open the DMG and **drag SiteBlocker into Applications**.
 3. **First launch only.** SiteBlocker is not yet notarized by Apple, so macOS asks you to confirm once:
    - **macOS 15 Sequoia and newer:** open SiteBlocker, click **Done** on the warning, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
@@ -104,7 +104,7 @@ SiteBlocker is a free, native Mac **menu bar app** that blocks in every browser,
 
 ## Feedback and support
 
-Found a bug or have an idea? [Open an issue](https://github.com/newsyoga/siteblocker-mac/issues). Please include your macOS version and what you expected to happen.
+Found a bug or have an idea? [Open an issue](https://github.com/newsyoga/siteblocker/issues). Please include your macOS version and what you expected to happen.
 
 ## License
 
