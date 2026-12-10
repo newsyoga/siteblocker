@@ -182,7 +182,7 @@
       <h2>Watch the 30-second tour</h2>
       <p class="sub">See how SiteBlocker blocks distractions on your Mac, from choosing sites to weekly free time.</p>
       <div class="video-wrap">
-        <video id="promo" controls playsinline muted preload="none" poster="video/siteblocker-mac-promo-poster.jpg" width="1920" height="1080"
+        <video id="promo" controls playsinline muted preload="metadata" poster="video/siteblocker-mac-promo-poster.jpg" width="1920" height="1080"
                aria-label="SiteBlocker for Mac promo video">
           <source src="video/siteblocker-mac-promo.mp4" type="video/mp4">
           Your browser cannot play this video. <a href="video/siteblocker-mac-promo.mp4">Download it</a> instead.
@@ -275,11 +275,11 @@
 
 <script>
   // Autoplay the promo (muted, as browsers require) when it scrolls into view; pause when it leaves.
-  // A viewer who pauses it keeps it paused; unmuting keeps the sound on; "Reduce motion" turns autoplay off.
+  // A viewer who pauses it keeps it paused; unmuting keeps the sound on.
   (function () {
     var v = document.getElementById('promo'), btn = document.getElementById('unmute');
     if (!v || !('IntersectionObserver' in window)) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.muted = true; v.defaultMuted = true;     // Safari/Chrome only allow autoplay while muted
     var userPaused = false, autoPausing = false;
     v.addEventListener('pause', function () { if (!autoPausing && !v.ended) userPaused = true; autoPausing = false; });
     v.addEventListener('play', function () { userPaused = false; });
