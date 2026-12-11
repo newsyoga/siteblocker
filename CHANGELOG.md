@@ -2,6 +2,16 @@
 
 All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker/releases).
 
+## 1.4.0 (2026-12-12)
+
+**SiteBlocker for Mac is now Fokus**, a focus app for doing your best work. Website: https://productify.online/fokus/
+
+- New name, icon and colours. The download is now `Fokus.dmg` (the old `SiteBlocker.dmg` link still works and gives the same app).
+- First screen asks **What pulls you out of focus?** and adds two new groups: **News** (Google News, CNN, BBC, NYTimes, Times of India, Hacker News…) and **Games** (Chess.com, Roblox, Steam, Epic Games, Poki, CrazyGames…).
+- **Start focusing** starts blocking; the dashboard says **Focus mode is on**.
+- Adult content stays available as an optional card, off unless you tick it.
+- Upgrading keeps all your blocked sites, apps, free time, settings and password. When Fokus first opens, it quits the old SiteBlocker app and moves it to the Trash. Click **Update helper** once (with your password if you set one).
+
 ## 1.3.0 (2026-12-11)
 
 **Block apps too.**
