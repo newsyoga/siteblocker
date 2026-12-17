@@ -60,9 +60,7 @@ If you have ever closed a distracting tab and caught yourself typing its address
 
 1. **[Download Fokus.dmg](https://github.com/newsyoga/siteblocker/releases/latest/download/Fokus.dmg)** (or pick a version on the [Releases page](https://github.com/newsyoga/siteblocker/releases)).
 2. Open the DMG and **drag Fokus into Applications** (Fokus is the new name of SiteBlocker).
-3. **First launch only.** SiteBlocker is not yet notarized by Apple, so macOS asks you to confirm once:
-   - **macOS 15 Sequoia and newer:** open SiteBlocker, click **Done** on the warning, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
-   - **macOS 13 Ventura / 14 Sonoma:** **right-click** SiteBlocker in Applications → **Open** → **Open**.
+3. Open Fokus. It is signed and notarized by Apple, so it opens straight away with no security warning.
 4. Click **Install helper** and enter your Mac's password. The helper is the small background part that does the blocking for every app.
 5. **Choose what to block** (sites, groups, adult content and apps), set a password (recommended), and press **Start blocking**.
 
