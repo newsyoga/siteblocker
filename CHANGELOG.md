@@ -2,6 +2,13 @@
 
 All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker/releases).
 
+## 1.4.1 (2026-12-17)
+
+**Fokus is now notarized by Apple.**
+
+- Signed with an Apple Developer ID and notarized by Apple, so macOS opens it straight away: no more "Apple could not verify Fokus" warning and no trip to Privacy & Security → Open Anyway.
+- No other changes from 1.4.0. Upgrading keeps all your settings. Click **Update helper** once (with your password if you set one).
+
 ## 1.4.0 (2026-12-12)
 
 **SiteBlocker for Mac is now Fokus**, a focus app for doing your best work. Website: https://productify.online/fokus/
