@@ -2,6 +2,19 @@
 
 All notable changes to SiteBlocker, the free website blocker for macOS. Downloads are on the [Releases page](https://github.com/newsyoga/siteblocker/releases).
 
+## 1.5.0 (2026-12-20)
+
+**Password on Start, one-click updates.**
+
+- **Start focusing asks for a password**: set one so Fokus sticks, or choose **Start without password**. Your last password is filled in for you, and every password box has an eye button to show what you type.
+- **Turning Fokus off also removes the password**, so the next Start asks again.
+- **Forgot your password?** Every password box has a **Forgot password?** link: email support@productify.online and we'll help you unlock Fokus.
+- **A clear "Fokus is on" message** after Start: blocking can take up to 15 minutes to reach every site, and you should quit your browser completely (⌘Q) and open it again.
+- **Automatic update check**: Fokus checks for new versions every day and updates with one click (only installs updates signed by Productify).
+- **Adult content is selected by default** the first time you open Fokus (you can untick it).
+- **Anonymous usage count**: Fokus sends one anonymous "still in use" signal a day (app and macOS version, via TelemetryDeck) so we know how many people use it. Never your sites, apps or settings. Turn it off in About.
+- Upgrading keeps your blocked sites, apps and settings. Click **Update helper** once.
+
 ## 1.4.1 (2026-12-17)
 
 **Fokus is now notarized by Apple.**
