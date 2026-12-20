@@ -42,7 +42,7 @@ If you have ever closed a distracting tab and caught yourself typing its address
 - 🖥 **Lives in the menu bar**: see your status, block a site, take your free time or pause in one click.
 - 🔁 **Survives restarts**: blocking starts at boot, even before you open the app.
 - ✅ **Allow list** for the rare false positive in the adult lists.
-- 🕊 **Private**: no account, no tracking, no ads. Blocked lookups are answered on your Mac and never leave it.
+- 🕊 **Private**: no account, no ads. Blocked lookups are answered on your Mac and never leave it. Fokus only sends an anonymous daily "still in use" count (app and macOS version), which you can turn off in About.
 
 ## Screenshots
 
@@ -113,7 +113,7 @@ Yes. The helper starts at boot and keeps blocking whether the app is open or not
 Open SiteBlocker → **Protection** → **Uninstall** (needs your password if you set one). This removes every block, puts your DNS settings back, and removes the helper. Then drag the app to the Trash.
 
 **Does SiteBlocker collect my data?**
-No. There is no account, analytics or tracking. Your lists and settings stay on your Mac.
+No. There is no account, and your lists and settings stay on your Mac. Fokus only sends an anonymous daily "still in use" count (app and macOS version, via TelemetryDeck) so we know how many people use it; turn it off in About.
 
 **How is it different from Cold Turkey, SelfControl, Freedom or Screen Time?**
 SiteBlocker is a free, native Mac **menu bar app** that blocks in every browser, includes a **1M+ domain adult filter**, blocks **all subdomains**, reaches **open tabs** within seconds, **blocks apps**, and adds **weekly free time** and a **password lock**, with no subscription.
